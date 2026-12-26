@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+*.key
+# Dossier médical local (réponses des modèles)
+donnees/
+# Construction
+build/
+dist/
+sortie/

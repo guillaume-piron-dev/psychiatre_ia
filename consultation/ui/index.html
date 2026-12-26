@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="sombre">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Psychiatre IA</title>
+  <link rel="stylesheet" href="/ui/app.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%236366f1'/%3E%3Cpath d='M5 17h6l3-7 4 13 3-6h6' stroke='white' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+</head>
+<body>
+  <aside class="barre-laterale">
+    <div class="marque">
+      <div class="logo" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 17h6l3-7 4 13 3-6h6"/></svg></div>
+      <div><strong>Psychiatre IA</strong><span>consultation de modèles</span></div>
+    </div>
+    <nav id="nav">
+      <a href="#/" data-route="accueil"><span class="ic" data-ic="maison"></span>Tableau de bord</a>
+      <a href="#/consultation" data-route="consultation"><span class="ic" data-ic="stetho"></span>Nouvelle consultation</a>
+      <a href="#/dossiers" data-route="dossiers"><span class="ic" data-ic="dossier"></span>Dossiers</a>
+      <a href="#/comparatif" data-route="comparatif"><span class="ic" data-ic="barres"></span>Comparatif</a>
+      <a href="#/pharmacopee" data-route="pharmacopee"><span class="ic" data-ic="gelule"></span>Pharmacopée</a>
+      <a href="#/classification" data-route="classification"><span class="ic" data-ic="livre"></span>Classification DSM-IA</a>
+    </nav>
+    <div class="pied">
+      <div id="etat-ollama" class="pastille">Ollama : vérification…</div>
+      <button id="theme" class="bouton fantome petit" type="button">Thème clair</button>
+      <button id="quitter" class="bouton fantome petit" type="button">Quitter</button>
+      <p class="mention">Tout reste sur ce poste. Métaphore psychiatrique, aucune valeur médicale.</p>
+    </div>
+  </aside>
+  <main id="vue" tabindex="-1"></main>
+  <script src="/ui/app.js"></script>
+</body>
+</html>
